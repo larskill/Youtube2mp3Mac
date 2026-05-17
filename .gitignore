@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.mp3
+*.m4a
+*.webm
+.DS_Store
